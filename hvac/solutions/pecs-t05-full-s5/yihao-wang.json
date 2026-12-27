@@ -1,0 +1,145 @@
+{
+  "format": "hvac-field-service-solution",
+  "format_version": "1.0",
+  "instance": "pecs-t05-full-s5",
+  "solution": "yihao-wang",
+  "routes": [
+    {
+      "team": "team01",
+      "stops": [
+        {
+          "job": "j0068",
+          "start": 486
+        },
+        {
+          "job": "j0124",
+          "start": 550
+        },
+        {
+          "job": "j0194",
+          "start": 612
+        },
+        {
+          "job": "j0310",
+          "start": 674
+        },
+        {
+          "job": "j0378",
+          "start": 780
+        },
+        {
+          "job": "j0054",
+          "start": 841
+        },
+        {
+          "job": "j0003",
+          "start": 904
+        }
+      ]
+    },
+    {
+      "team": "team02",
+      "stops": [
+        {
+          "job": "j0450",
+          "start": 483
+        },
+        {
+          "job": "j0138",
+          "start": 576
+        },
+        {
+          "job": "j0288",
+          "start": 750
+        },
+        {
+          "job": "j0335",
+          "start": 872
+        },
+        {
+          "job": "j0159",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team03",
+      "stops": [
+        {
+          "job": "j0311",
+          "start": 483
+        },
+        {
+          "job": "j0444",
+          "start": 515
+        },
+        {
+          "job": "j0351",
+          "start": 581
+        },
+        {
+          "job": "j0383",
+          "start": 750
+        },
+        {
+          "job": "j0241",
+          "start": 782
+        }
+      ]
+    },
+    {
+      "team": "team04",
+      "stops": [
+        {
+          "job": "j0074",
+          "start": 482
+        },
+        {
+          "job": "j0160",
+          "start": 543
+        },
+        {
+          "job": "j0191",
+          "start": 582
+        },
+        {
+          "job": "j0345",
+          "start": 647
+        },
+        {
+          "job": "j0142",
+          "start": 750
+        },
+        {
+          "job": "j0263",
+          "start": 816
+        },
+        {
+          "job": "j0271",
+          "start": 878
+        }
+      ]
+    }
+  ],
+  "objective": {
+    "service_minutes": 1680,
+    "priority3_service_minutes": 720,
+    "travel_time_s": 7740,
+    "travel_distance_m": 83458,
+    "jobs_served": 24
+  },
+  "provenance": {
+    "solver": {
+      "name": "Yihao WANG - route labelling and set packing",
+      "version": "1.0",
+      "commit": null
+    },
+    "iteration_budget": null,
+    "random_seed": null,
+    "fixed_clock": null,
+    "date": "2026-12-27",
+    "wall_time_s": 0.368,
+    "invocation_sha256": "8cbc95739dbad38038ebc0c1f1666caf891ee3ca322c28907fcc1517a8be4153",
+    "note": "Yihao WANG. Independent solution from the published HVAC 1.1.0 problem and road matrices. Per-team route labelling followed by mixed-integer route selection. RDO routes used only for comparison."
+  }
+}
