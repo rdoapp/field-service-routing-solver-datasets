@@ -1,0 +1,1406 @@
+{
+  "format": "hvac-field-service-solution",
+  "format_version": "1.0",
+  "instance": "pecs-t50-full-s1",
+  "solution": "yihao-wang",
+  "routes": [
+    {
+      "team": "team01",
+      "stops": [
+        {
+          "job": "j0903",
+          "start": 488
+        },
+        {
+          "job": "j0289",
+          "start": 550
+        },
+        {
+          "job": "j0551",
+          "start": 611
+        },
+        {
+          "job": "j0472",
+          "start": 673
+        },
+        {
+          "job": "j0628",
+          "start": 780
+        },
+        {
+          "job": "j0847",
+          "start": 842
+        },
+        {
+          "job": "j0700",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team02",
+      "stops": [
+        {
+          "job": "j0006",
+          "start": 484
+        },
+        {
+          "job": "j0541",
+          "start": 515
+        },
+        {
+          "job": "j0852",
+          "start": 578
+        },
+        {
+          "job": "j0898",
+          "start": 641
+        },
+        {
+          "job": "j0859",
+          "start": 705
+        },
+        {
+          "job": "j0411",
+          "start": 780
+        },
+        {
+          "job": "j0007",
+          "start": 845
+        },
+        {
+          "job": "j0900",
+          "start": 881
+        },
+        {
+          "job": "j0687",
+          "start": 942
+        }
+      ]
+    },
+    {
+      "team": "team03",
+      "stops": [
+        {
+          "job": "j0593",
+          "start": 482
+        },
+        {
+          "job": "j0601",
+          "start": 545
+        },
+        {
+          "job": "j0049",
+          "start": 609
+        },
+        {
+          "job": "j0373",
+          "start": 672
+        },
+        {
+          "job": "j0662",
+          "start": 780
+        },
+        {
+          "job": "j1052",
+          "start": 846
+        },
+        {
+          "job": "j0893",
+          "start": 908
+        }
+      ]
+    },
+    {
+      "team": "team04",
+      "stops": [
+        {
+          "job": "j0395",
+          "start": 485
+        },
+        {
+          "job": "j0323",
+          "start": 548
+        },
+        {
+          "job": "j0255",
+          "start": 612
+        },
+        {
+          "job": "j0756",
+          "start": 673
+        },
+        {
+          "job": "j0141",
+          "start": 780
+        },
+        {
+          "job": "j0443",
+          "start": 841
+        },
+        {
+          "job": "j1182",
+          "start": 904
+        }
+      ]
+    },
+    {
+      "team": "team05",
+      "stops": [
+        {
+          "job": "j0269",
+          "start": 488
+        },
+        {
+          "job": "j0412",
+          "start": 550
+        },
+        {
+          "job": "j0108",
+          "start": 611
+        },
+        {
+          "job": "j0758",
+          "start": 673
+        },
+        {
+          "job": "j0409",
+          "start": 780
+        },
+        {
+          "job": "j1320",
+          "start": 842
+        },
+        {
+          "job": "j0641",
+          "start": 909
+        }
+      ]
+    },
+    {
+      "team": "team06",
+      "stops": [
+        {
+          "job": "j0109",
+          "start": 508
+        },
+        {
+          "job": "j0644",
+          "start": 539
+        },
+        {
+          "job": "j0358",
+          "start": 750
+        },
+        {
+          "job": "j0244",
+          "start": 782
+        }
+      ]
+    },
+    {
+      "team": "team07",
+      "stops": [
+        {
+          "job": "j1105",
+          "start": 485
+        },
+        {
+          "job": "j0562",
+          "start": 517
+        },
+        {
+          "job": "j1281",
+          "start": 578
+        },
+        {
+          "job": "j0582",
+          "start": 639
+        },
+        {
+          "job": "j0924",
+          "start": 750
+        },
+        {
+          "job": "j1236",
+          "start": 781
+        }
+      ]
+    },
+    {
+      "team": "team08",
+      "stops": [
+        {
+          "job": "j0245",
+          "start": 486
+        },
+        {
+          "job": "j1120",
+          "start": 517
+        },
+        {
+          "job": "j0193",
+          "start": 583
+        },
+        {
+          "job": "j0643",
+          "start": 644
+        },
+        {
+          "job": "j0094",
+          "start": 750
+        },
+        {
+          "job": "j0935",
+          "start": 781
+        },
+        {
+          "job": "j0978",
+          "start": 844
+        },
+        {
+          "job": "j1220",
+          "start": 907
+        }
+      ]
+    },
+    {
+      "team": "team09",
+      "stops": [
+        {
+          "job": "j0830",
+          "start": 482
+        },
+        {
+          "job": "j1345",
+          "start": 520
+        },
+        {
+          "job": "j0508",
+          "start": 672
+        },
+        {
+          "job": "j0904",
+          "start": 750
+        },
+        {
+          "job": "j0536",
+          "start": 812
+        },
+        {
+          "job": "j1133",
+          "start": 874
+        }
+      ]
+    },
+    {
+      "team": "team10",
+      "stops": [
+        {
+          "job": "j0522",
+          "start": 507
+        },
+        {
+          "job": "j1087",
+          "start": 540
+        },
+        {
+          "job": "j0829",
+          "start": 751
+        },
+        {
+          "job": "j1012",
+          "start": 812
+        },
+        {
+          "job": "j1002",
+          "start": 843
+        },
+        {
+          "job": "j1234",
+          "start": 904
+        }
+      ]
+    },
+    {
+      "team": "team11",
+      "stops": [
+        {
+          "job": "j1040",
+          "start": 487
+        },
+        {
+          "job": "j0995",
+          "start": 549
+        },
+        {
+          "job": "j0389",
+          "start": 610
+        },
+        {
+          "job": "j0715",
+          "start": 641
+        },
+        {
+          "job": "j1306",
+          "start": 750
+        },
+        {
+          "job": "j1085",
+          "start": 813
+        },
+        {
+          "job": "j0985",
+          "start": 875
+        },
+        {
+          "job": "j1312",
+          "start": 936
+        }
+      ]
+    },
+    {
+      "team": "team12",
+      "stops": [
+        {
+          "job": "j0407",
+          "start": 483
+        },
+        {
+          "job": "j0159",
+          "start": 669
+        },
+        {
+          "job": "j0220",
+          "start": 750
+        },
+        {
+          "job": "j1088",
+          "start": 871
+        },
+        {
+          "job": "j0319",
+          "start": 902
+        }
+      ]
+    },
+    {
+      "team": "team13",
+      "stops": [
+        {
+          "job": "j0331",
+          "start": 481
+        },
+        {
+          "job": "j0107",
+          "start": 542
+        },
+        {
+          "job": "j1226",
+          "start": 605
+        },
+        {
+          "job": "j0469",
+          "start": 750
+        },
+        {
+          "job": "j0102",
+          "start": 811
+        },
+        {
+          "job": "j0532",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team14",
+      "stops": [
+        {
+          "job": "j0349",
+          "start": 507
+        },
+        {
+          "job": "j1251",
+          "start": 538
+        },
+        {
+          "job": "j1209",
+          "start": 599
+        },
+        {
+          "job": "j1305",
+          "start": 750
+        },
+        {
+          "job": "j0674",
+          "start": 783
+        },
+        {
+          "job": "j0264",
+          "start": 847
+        },
+        {
+          "job": "j1225",
+          "start": 911
+        }
+      ]
+    },
+    {
+      "team": "team15",
+      "stops": [
+        {
+          "job": "j1198",
+          "start": 483
+        },
+        {
+          "job": "j0215",
+          "start": 604
+        },
+        {
+          "job": "j0631",
+          "start": 665
+        },
+        {
+          "job": "j0976",
+          "start": 750
+        },
+        {
+          "job": "j0750",
+          "start": 842
+        }
+      ]
+    },
+    {
+      "team": "team16",
+      "stops": [
+        {
+          "job": "j0222",
+          "start": 487
+        },
+        {
+          "job": "j1180",
+          "start": 518
+        },
+        {
+          "job": "j0275",
+          "start": 750
+        },
+        {
+          "job": "j0811",
+          "start": 811
+        },
+        {
+          "job": "j0279",
+          "start": 902
+        }
+      ]
+    },
+    {
+      "team": "team17",
+      "stops": [
+        {
+          "job": "j1135",
+          "start": 487
+        },
+        {
+          "job": "j1129",
+          "start": 549
+        },
+        {
+          "job": "j0793",
+          "start": 611
+        },
+        {
+          "job": "j0673",
+          "start": 672
+        },
+        {
+          "job": "j0308",
+          "start": 750
+        },
+        {
+          "job": "j0537",
+          "start": 813
+        },
+        {
+          "job": "j1277",
+          "start": 878
+        },
+        {
+          "job": "j0124",
+          "start": 940
+        }
+      ]
+    },
+    {
+      "team": "team18",
+      "stops": [
+        {
+          "job": "j1136",
+          "start": 505
+        },
+        {
+          "job": "j0429",
+          "start": 537
+        },
+        {
+          "job": "j0692",
+          "start": 568
+        },
+        {
+          "job": "j0005",
+          "start": 659
+        },
+        {
+          "job": "j0850",
+          "start": 750
+        },
+        {
+          "job": "j1348",
+          "start": 841
+        },
+        {
+          "job": "j0713",
+          "start": 902
+        }
+      ]
+    },
+    {
+      "team": "team19",
+      "stops": [
+        {
+          "job": "j0592",
+          "start": 483
+        },
+        {
+          "job": "j1241",
+          "start": 516
+        },
+        {
+          "job": "j0229",
+          "start": 750
+        },
+        {
+          "job": "j1232",
+          "start": 782
+        },
+        {
+          "job": "j0921",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team20",
+      "stops": [
+        {
+          "job": "j0826",
+          "start": 485
+        },
+        {
+          "job": "j0276",
+          "start": 552
+        },
+        {
+          "job": "j0402",
+          "start": 616
+        },
+        {
+          "job": "j0223",
+          "start": 649
+        },
+        {
+          "job": "j0529",
+          "start": 750
+        },
+        {
+          "job": "j0743",
+          "start": 813
+        },
+        {
+          "job": "j0676",
+          "start": 845
+        },
+        {
+          "job": "j1336",
+          "start": 918
+        }
+      ]
+    },
+    {
+      "team": "team21",
+      "stops": [
+        {
+          "job": "j0603",
+          "start": 487
+        },
+        {
+          "job": "j0290",
+          "start": 639
+        },
+        {
+          "job": "j0496",
+          "start": 750
+        },
+        {
+          "job": "j1338",
+          "start": 901
+        }
+      ]
+    },
+    {
+      "team": "team22",
+      "stops": [
+        {
+          "job": "j0474",
+          "start": 506
+        },
+        {
+          "job": "j0510",
+          "start": 538
+        },
+        {
+          "job": "j0457",
+          "start": 750
+        },
+        {
+          "job": "j0325",
+          "start": 872
+        },
+        {
+          "job": "j0732",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team23",
+      "stops": [
+        {
+          "job": "j0461",
+          "start": 484
+        },
+        {
+          "job": "j1319",
+          "start": 547
+        },
+        {
+          "job": "j1005",
+          "start": 611
+        },
+        {
+          "job": "j0929",
+          "start": 673
+        },
+        {
+          "job": "j0544",
+          "start": 750
+        },
+        {
+          "job": "j0625",
+          "start": 814
+        },
+        {
+          "job": "j0261",
+          "start": 877
+        },
+        {
+          "job": "j0274",
+          "start": 940
+        }
+      ]
+    },
+    {
+      "team": "team24",
+      "stops": [
+        {
+          "job": "j0301",
+          "start": 488
+        },
+        {
+          "job": "j0967",
+          "start": 612
+        },
+        {
+          "job": "j0707",
+          "start": 750
+        },
+        {
+          "job": "j0285",
+          "start": 931
+        }
+      ]
+    },
+    {
+      "team": "team25",
+      "stops": [
+        {
+          "job": "j0154",
+          "start": 504
+        },
+        {
+          "job": "j0284",
+          "start": 565
+        },
+        {
+          "job": "j0785",
+          "start": 689
+        },
+        {
+          "job": "j0663",
+          "start": 750
+        },
+        {
+          "job": "j0718",
+          "start": 842
+        }
+      ]
+    },
+    {
+      "team": "team26",
+      "stops": [
+        {
+          "job": "j1108",
+          "start": 482
+        },
+        {
+          "job": "j1262",
+          "start": 598
+        },
+        {
+          "job": "j0666",
+          "start": 689
+        },
+        {
+          "job": "j0418",
+          "start": 750
+        },
+        {
+          "job": "j0180",
+          "start": 783
+        },
+        {
+          "job": "j1095",
+          "start": 847
+        },
+        {
+          "job": "j0975",
+          "start": 913
+        }
+      ]
+    },
+    {
+      "team": "team27",
+      "stops": [
+        {
+          "job": "j0757",
+          "start": 486
+        },
+        {
+          "job": "j0294",
+          "start": 548
+        },
+        {
+          "job": "j1124",
+          "start": 670
+        },
+        {
+          "job": "j0742",
+          "start": 750
+        },
+        {
+          "job": "j0439",
+          "start": 842
+        },
+        {
+          "job": "j0741",
+          "start": 905
+        }
+      ]
+    },
+    {
+      "team": "team28",
+      "stops": [
+        {
+          "job": "j0093",
+          "start": 482
+        },
+        {
+          "job": "j1307",
+          "start": 518
+        },
+        {
+          "job": "j0837",
+          "start": 670
+        },
+        {
+          "job": "j0367",
+          "start": 750
+        },
+        {
+          "job": "j0723",
+          "start": 782
+        }
+      ]
+    },
+    {
+      "team": "team29",
+      "stops": [
+        {
+          "job": "j0463",
+          "start": 482
+        },
+        {
+          "job": "j1197",
+          "start": 556
+        },
+        {
+          "job": "j0303",
+          "start": 619
+        },
+        {
+          "job": "j0020",
+          "start": 680
+        },
+        {
+          "job": "j0971",
+          "start": 750
+        },
+        {
+          "job": "j0268",
+          "start": 814
+        },
+        {
+          "job": "j0419",
+          "start": 878
+        },
+        {
+          "job": "j1239",
+          "start": 941
+        }
+      ]
+    },
+    {
+      "team": "team30",
+      "stops": [
+        {
+          "job": "j0610",
+          "start": 507
+        },
+        {
+          "job": "j1048",
+          "start": 538
+        },
+        {
+          "job": "j0217",
+          "start": 659
+        },
+        {
+          "job": "j0218",
+          "start": 750
+        },
+        {
+          "job": "j0256",
+          "start": 874
+        },
+        {
+          "job": "j0573",
+          "start": 935
+        }
+      ]
+    },
+    {
+      "team": "team31",
+      "stops": [
+        {
+          "job": "j0079",
+          "start": 484
+        },
+        {
+          "job": "j1286",
+          "start": 518
+        },
+        {
+          "job": "j0840",
+          "start": 579
+        },
+        {
+          "job": "j0394",
+          "start": 641
+        },
+        {
+          "job": "j0703",
+          "start": 750
+        },
+        {
+          "job": "j0720",
+          "start": 810
+        },
+        {
+          "job": "j0588",
+          "start": 841
+        },
+        {
+          "job": "j0383",
+          "start": 902
+        }
+      ]
+    },
+    {
+      "team": "team32",
+      "stops": [
+        {
+          "job": "j0174",
+          "start": 489
+        },
+        {
+          "job": "j0876",
+          "start": 550
+        },
+        {
+          "job": "j0564",
+          "start": 581
+        },
+        {
+          "job": "j0574",
+          "start": 642
+        },
+        {
+          "job": "j0153",
+          "start": 750
+        },
+        {
+          "job": "j0519",
+          "start": 813
+        },
+        {
+          "job": "j1092",
+          "start": 844
+        },
+        {
+          "job": "j0161",
+          "start": 912
+        }
+      ]
+    },
+    {
+      "team": "team33",
+      "stops": [
+        {
+          "job": "j0096",
+          "start": 488
+        },
+        {
+          "job": "j0462",
+          "start": 520
+        },
+        {
+          "job": "j1253",
+          "start": 581
+        },
+        {
+          "job": "j0889",
+          "start": 750
+        },
+        {
+          "job": "j1199",
+          "start": 932
+        }
+      ]
+    },
+    {
+      "team": "team34",
+      "stops": [
+        {
+          "job": "j0063",
+          "start": 484
+        },
+        {
+          "job": "j0001",
+          "start": 545
+        },
+        {
+          "job": "j0143",
+          "start": 669
+        },
+        {
+          "job": "j1160",
+          "start": 750
+        },
+        {
+          "job": "j1148",
+          "start": 781
+        }
+      ]
+    },
+    {
+      "team": "team35",
+      "stops": [
+        {
+          "job": "j0699",
+          "start": 485
+        },
+        {
+          "job": "j0337",
+          "start": 516
+        },
+        {
+          "job": "j1073",
+          "start": 577
+        },
+        {
+          "job": "j0288",
+          "start": 613
+        },
+        {
+          "job": "j0791",
+          "start": 676
+        },
+        {
+          "job": "j1284",
+          "start": 750
+        },
+        {
+          "job": "j0888",
+          "start": 813
+        },
+        {
+          "job": "j0495",
+          "start": 845
+        },
+        {
+          "job": "j0434",
+          "start": 908
+        }
+      ]
+    },
+    {
+      "team": "team36",
+      "stops": [
+        {
+          "job": "j0396",
+          "start": 486
+        },
+        {
+          "job": "j0557",
+          "start": 547
+        },
+        {
+          "job": "j0403",
+          "start": 640
+        },
+        {
+          "job": "j1064",
+          "start": 750
+        },
+        {
+          "job": "j1324",
+          "start": 871
+        },
+        {
+          "job": "j0477",
+          "start": 932
+        }
+      ]
+    },
+    {
+      "team": "team37",
+      "stops": [
+        {
+          "job": "j0139",
+          "start": 482
+        },
+        {
+          "job": "j1053",
+          "start": 543
+        },
+        {
+          "job": "j1038",
+          "start": 604
+        },
+        {
+          "job": "j0658",
+          "start": 666
+        },
+        {
+          "job": "j0091",
+          "start": 750
+        },
+        {
+          "job": "j0189",
+          "start": 781
+        },
+        {
+          "job": "j1118",
+          "start": 842
+        },
+        {
+          "job": "j0464",
+          "start": 903
+        }
+      ]
+    },
+    {
+      "team": "team38",
+      "stops": [
+        {
+          "job": "j1258",
+          "start": 510
+        },
+        {
+          "job": "j0150",
+          "start": 690
+        },
+        {
+          "job": "j0918",
+          "start": 756
+        },
+        {
+          "job": "j0928",
+          "start": 818
+        },
+        {
+          "job": "j0575",
+          "start": 879
+        },
+        {
+          "job": "j1121",
+          "start": 910
+        }
+      ]
+    },
+    {
+      "team": "team39",
+      "stops": [
+        {
+          "job": "j1111",
+          "start": 482
+        },
+        {
+          "job": "j0277",
+          "start": 513
+        },
+        {
+          "job": "j1294",
+          "start": 576
+        },
+        {
+          "job": "j1279",
+          "start": 750
+        },
+        {
+          "job": "j0812",
+          "start": 841
+        },
+        {
+          "job": "j1130",
+          "start": 902
+        }
+      ]
+    },
+    {
+      "team": "team40",
+      "stops": [
+        {
+          "job": "j0393",
+          "start": 506
+        },
+        {
+          "job": "j0583",
+          "start": 567
+        },
+        {
+          "job": "j0045",
+          "start": 629
+        },
+        {
+          "job": "j1242",
+          "start": 660
+        },
+        {
+          "job": "j0941",
+          "start": 757
+        },
+        {
+          "job": "j1058",
+          "start": 938
+        }
+      ]
+    },
+    {
+      "team": "team41",
+      "stops": [
+        {
+          "job": "j1285",
+          "start": 483
+        },
+        {
+          "job": "j0748",
+          "start": 546
+        },
+        {
+          "job": "j0365",
+          "start": 645
+        },
+        {
+          "job": "j0585",
+          "start": 750
+        },
+        {
+          "job": "j0332",
+          "start": 814
+        },
+        {
+          "job": "j0481",
+          "start": 851
+        },
+        {
+          "job": "j0465",
+          "start": 915
+        }
+      ]
+    },
+    {
+      "team": "team42",
+      "stops": [
+        {
+          "job": "j0237",
+          "start": 529
+        },
+        {
+          "job": "j0002",
+          "start": 563
+        },
+        {
+          "job": "j0067",
+          "start": 594
+        },
+        {
+          "job": "j0556",
+          "start": 750
+        },
+        {
+          "job": "j0230",
+          "start": 811
+        },
+        {
+          "job": "j1061",
+          "start": 872
+        },
+        {
+          "job": "j0728",
+          "start": 933
+        }
+      ]
+    },
+    {
+      "team": "team43",
+      "stops": [
+        {
+          "job": "j1034",
+          "start": 488
+        },
+        {
+          "job": "j1021",
+          "start": 550
+        },
+        {
+          "job": "j0539",
+          "start": 641
+        },
+        {
+          "job": "j1179",
+          "start": 750
+        },
+        {
+          "job": "j0594",
+          "start": 932
+        }
+      ]
+    },
+    {
+      "team": "team44",
+      "stops": [
+        {
+          "job": "j0759",
+          "start": 488
+        },
+        {
+          "job": "j1044",
+          "start": 520
+        },
+        {
+          "job": "j1106",
+          "start": 583
+        },
+        {
+          "job": "j1091",
+          "start": 656
+        },
+        {
+          "job": "j0999",
+          "start": 750
+        },
+        {
+          "job": "j0363",
+          "start": 821
+        },
+        {
+          "job": "j0854",
+          "start": 855
+        },
+        {
+          "job": "j0962",
+          "start": 918
+        }
+      ]
+    },
+    {
+      "team": "team45",
+      "stops": [
+        {
+          "job": "j0436",
+          "start": 482
+        },
+        {
+          "job": "j1020",
+          "start": 515
+        },
+        {
+          "job": "j1257",
+          "start": 637
+        },
+        {
+          "job": "j0917",
+          "start": 750
+        },
+        {
+          "job": "j0857",
+          "start": 935
+        }
+      ]
+    }
+  ],
+  "objective": {
+    "service_minutes": 18840,
+    "priority3_service_minutes": 5580,
+    "travel_time_s": 87840,
+    "travel_distance_m": 966590,
+    "jobs_served": 288
+  },
+  "provenance": {
+    "solver": {
+      "name": "Yihao WANG - urgency-labelled sequential routing",
+      "version": "1.0",
+      "commit": null
+    },
+    "iteration_budget": null,
+    "random_seed": null,
+    "fixed_clock": null,
+    "date": "2026-12-27",
+    "wall_time_s": 3.713,
+    "invocation_sha256": "ddae0640749882878ab6eb80c23986316c7a1c906fcab6dfb88c21b78f21434f",
+    "note": "Yihao WANG. Independent solution from the published HVAC 1.1.0 problem and road matrices. Sequential team routing with labels for service time, urgency and last stop. RDO routes used only for comparison."
+  }
+}
